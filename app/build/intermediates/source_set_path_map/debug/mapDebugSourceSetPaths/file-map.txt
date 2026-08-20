@@ -1,0 +1,55 @@
+com.hritik.batteryruntimetracker.app-activity-ktx-1.10.0-0 C:\Users\hrith\.gradle\caches\8.9\transforms\04f56db56fe603bca1a5640af24139fe\transformed\activity-ktx-1.10.0\res
+com.hritik.batteryruntimetracker.app-customview-poolingcontainer-1.0.0-1 C:\Users\hrith\.gradle\caches\8.9\transforms\196b05f13d40afe6ec8b2550d16223f7\transformed\customview-poolingcontainer-1.0.0\res
+com.hritik.batteryruntimetracker.app-lifecycle-viewmodel-savedstate-2.8.7-2 C:\Users\hrith\.gradle\caches\8.9\transforms\1a670d7f38af3be0dc5d55f807eec69f\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.hritik.batteryruntimetracker.app-ui-release-3 C:\Users\hrith\.gradle\caches\8.9\transforms\1b5f938fdcf7511299cff6e006cace3a\transformed\ui-release\res
+com.hritik.batteryruntimetracker.app-startup-runtime-1.1.1-4 C:\Users\hrith\.gradle\caches\8.9\transforms\1f9902d6379a51311da8f1455625ea50\transformed\startup-runtime-1.1.1\res
+com.hritik.batteryruntimetracker.app-sqlite-framework-2.4.0-5 C:\Users\hrith\.gradle\caches\8.9\transforms\2546c53011d6ebc57edbb445ffd5a2c4\transformed\sqlite-framework-2.4.0\res
+com.hritik.batteryruntimetracker.app-savedstate-ktx-1.2.1-6 C:\Users\hrith\.gradle\caches\8.9\transforms\28b426be20963918bcfae54253424e55\transformed\savedstate-ktx-1.2.1\res
+com.hritik.batteryruntimetracker.app-runtime-release-7 C:\Users\hrith\.gradle\caches\8.9\transforms\32336c3962f5668ffa4fb17a5c35cc9b\transformed\runtime-release\res
+com.hritik.batteryruntimetracker.app-annotation-experimental-1.4.1-8 C:\Users\hrith\.gradle\caches\8.9\transforms\34dabe41d25b5c4438b1c6669b7ed45a\transformed\annotation-experimental-1.4.1\res
+com.hritik.batteryruntimetracker.app-lifecycle-viewmodel-compose-release-9 C:\Users\hrith\.gradle\caches\8.9\transforms\3716d42c5228773871ede3ec637fb1a8\transformed\lifecycle-viewmodel-compose-release\res
+com.hritik.batteryruntimetracker.app-lifecycle-process-2.8.7-10 C:\Users\hrith\.gradle\caches\8.9\transforms\3cb277b44e02ffc06265797d094f7a8b\transformed\lifecycle-process-2.8.7\res
+com.hritik.batteryruntimetracker.app-material-icons-extended-release-11 C:\Users\hrith\.gradle\caches\8.9\transforms\428218952f4b679cc5d379e3dcae8e39\transformed\material-icons-extended-release\res
+com.hritik.batteryruntimetracker.app-animation-core-release-12 C:\Users\hrith\.gradle\caches\8.9\transforms\4b4ab500419bb52db5097cb7afdcb6f2\transformed\animation-core-release\res
+com.hritik.batteryruntimetracker.app-foundation-release-13 C:\Users\hrith\.gradle\caches\8.9\transforms\4c51139b68c6225026a1259c84c57a1a\transformed\foundation-release\res
+com.hritik.batteryruntimetracker.app-lifecycle-livedata-core-2.8.7-14 C:\Users\hrith\.gradle\caches\8.9\transforms\51c445163eb60914c20f22c5fdb8ed69\transformed\lifecycle-livedata-core-2.8.7\res
+com.hritik.batteryruntimetracker.app-ui-text-release-15 C:\Users\hrith\.gradle\caches\8.9\transforms\5931de76a7ca5cf5f42da71b1e7e5209\transformed\ui-text-release\res
+com.hritik.batteryruntimetracker.app-lifecycle-runtime-release-16 C:\Users\hrith\.gradle\caches\8.9\transforms\5ebcb578025b951a4e29ae1e8385f42b\transformed\lifecycle-runtime-release\res
+com.hritik.batteryruntimetracker.app-ui-util-release-17 C:\Users\hrith\.gradle\caches\8.9\transforms\630943d704d1991cac599553f7a1f370\transformed\ui-util-release\res
+com.hritik.batteryruntimetracker.app-sqlite-2.4.0-18 C:\Users\hrith\.gradle\caches\8.9\transforms\644b569372b52bfe595ec484b32ee689\transformed\sqlite-2.4.0\res
+com.hritik.batteryruntimetracker.app-room-runtime-2.6.1-19 C:\Users\hrith\.gradle\caches\8.9\transforms\6a8d99c9c4f1e9c3dea20ea6e378d2fd\transformed\room-runtime-2.6.1\res
+com.hritik.batteryruntimetracker.app-activity-1.10.0-20 C:\Users\hrith\.gradle\caches\8.9\transforms\6e917ba495c03da1a44b5b232e9f8c6d\transformed\activity-1.10.0\res
+com.hritik.batteryruntimetracker.app-ui-tooling-data-release-21 C:\Users\hrith\.gradle\caches\8.9\transforms\7652da7803d9e7ba0325d612f1d214d3\transformed\ui-tooling-data-release\res
+com.hritik.batteryruntimetracker.app-room-ktx-2.6.1-22 C:\Users\hrith\.gradle\caches\8.9\transforms\871ea27d4bee76fd2d58d604fae73c69\transformed\room-ktx-2.6.1\res
+com.hritik.batteryruntimetracker.app-foundation-layout-release-23 C:\Users\hrith\.gradle\caches\8.9\transforms\899deb3e089db2d7c595be628b458ed0\transformed\foundation-layout-release\res
+com.hritik.batteryruntimetracker.app-core-1.15.0-24 C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\res
+com.hritik.batteryruntimetracker.app-graphics-path-1.0.1-25 C:\Users\hrith\.gradle\caches\8.9\transforms\8f5e3cbde1aeaab7a26c65b8ac664e54\transformed\graphics-path-1.0.1\res
+com.hritik.batteryruntimetracker.app-lifecycle-viewmodel-release-26 C:\Users\hrith\.gradle\caches\8.9\transforms\956a590224ae138080ae2e1b610ccb5c\transformed\lifecycle-viewmodel-release\res
+com.hritik.batteryruntimetracker.app-material-icons-core-release-27 C:\Users\hrith\.gradle\caches\8.9\transforms\9ba5f3832869bc02e39b286acdc54a06\transformed\material-icons-core-release\res
+com.hritik.batteryruntimetracker.app-savedstate-1.2.1-28 C:\Users\hrith\.gradle\caches\8.9\transforms\9ea7d73ec8113be4ec41ec8889d6db9b\transformed\savedstate-1.2.1\res
+com.hritik.batteryruntimetracker.app-lifecycle-viewmodel-ktx-2.8.7-29 C:\Users\hrith\.gradle\caches\8.9\transforms\9ee3560f1a99ef35bab770f1fa93a91e\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.hritik.batteryruntimetracker.app-core-ktx-1.15.0-30 C:\Users\hrith\.gradle\caches\8.9\transforms\aa817fb3ed524beab8d1aea8fff5d268\transformed\core-ktx-1.15.0\res
+com.hritik.batteryruntimetracker.app-activity-compose-1.10.0-31 C:\Users\hrith\.gradle\caches\8.9\transforms\af0d6e45da1bdffd1b1a9b26b17518d2\transformed\activity-compose-1.10.0\res
+com.hritik.batteryruntimetracker.app-lifecycle-runtime-ktx-release-32 C:\Users\hrith\.gradle\caches\8.9\transforms\b4092a698a1f5de13353cb84fcd287c8\transformed\lifecycle-runtime-ktx-release\res
+com.hritik.batteryruntimetracker.app-emoji2-1.3.0-33 C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\res
+com.hritik.batteryruntimetracker.app-ui-unit-release-34 C:\Users\hrith\.gradle\caches\8.9\transforms\c5265b89d3e116117bb9b01af8028281\transformed\ui-unit-release\res
+com.hritik.batteryruntimetracker.app-material-ripple-release-35 C:\Users\hrith\.gradle\caches\8.9\transforms\c5410dc9a7afac1e9a6c9bfd357c6a54\transformed\material-ripple-release\res
+com.hritik.batteryruntimetracker.app-ui-tooling-release-36 C:\Users\hrith\.gradle\caches\8.9\transforms\c9dd8068a09a11253e12fa541aa38a70\transformed\ui-tooling-release\res
+com.hritik.batteryruntimetracker.app-lifecycle-runtime-compose-release-37 C:\Users\hrith\.gradle\caches\8.9\transforms\d0502c1de04ead2b611e68f4b9f8f7aa\transformed\lifecycle-runtime-compose-release\res
+com.hritik.batteryruntimetracker.app-ui-geometry-release-38 C:\Users\hrith\.gradle\caches\8.9\transforms\d3005808c1faa1c06bcd8e5a98cc321c\transformed\ui-geometry-release\res
+com.hritik.batteryruntimetracker.app-ui-graphics-release-39 C:\Users\hrith\.gradle\caches\8.9\transforms\d3c4db1062838d82c03dc7989570ab44\transformed\ui-graphics-release\res
+com.hritik.batteryruntimetracker.app-material3-release-40 C:\Users\hrith\.gradle\caches\8.9\transforms\d96e8864181ff29583df1391b0ce80d0\transformed\material3-release\res
+com.hritik.batteryruntimetracker.app-core-runtime-2.2.0-41 C:\Users\hrith\.gradle\caches\8.9\transforms\dcc2bec987150e36a464c95ec9c971dc\transformed\core-runtime-2.2.0\res
+com.hritik.batteryruntimetracker.app-material-release-42 C:\Users\hrith\.gradle\caches\8.9\transforms\e4da9ba5ca3b0e832bae2d51d6963217\transformed\material-release\res
+com.hritik.batteryruntimetracker.app-runtime-saveable-release-43 C:\Users\hrith\.gradle\caches\8.9\transforms\eb40cf92209ead87370efcd20f9b7dc6\transformed\runtime-saveable-release\res
+com.hritik.batteryruntimetracker.app-animation-release-44 C:\Users\hrith\.gradle\caches\8.9\transforms\fb3e3d29f9979a1c781137eeb1d7447b\transformed\animation-release\res
+com.hritik.batteryruntimetracker.app-profileinstaller-1.4.0-45 C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\res
+com.hritik.batteryruntimetracker.app-tracing-1.2.0-46 C:\Users\hrith\.gradle\caches\8.9\transforms\fbcfdf435c546b61f53203e26d6170a9\transformed\tracing-1.2.0\res
+com.hritik.batteryruntimetracker.app-ui-tooling-preview-release-47 C:\Users\hrith\.gradle\caches\8.9\transforms\fe95f6eb23377099a9c74fae8fab9e47\transformed\ui-tooling-preview-release\res
+com.hritik.batteryruntimetracker.app-pngs-48 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\build\generated\res\pngs\debug
+com.hritik.batteryruntimetracker.app-resValues-49 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\build\generated\res\resValues\debug
+com.hritik.batteryruntimetracker.app-packageDebugResources-50 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.hritik.batteryruntimetracker.app-packageDebugResources-51 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.hritik.batteryruntimetracker.app-debug-52 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.hritik.batteryruntimetracker.app-debug-53 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\debug\res
+com.hritik.batteryruntimetracker.app-main-54 D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\res

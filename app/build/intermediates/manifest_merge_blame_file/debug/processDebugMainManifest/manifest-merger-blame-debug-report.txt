@@ -1,0 +1,183 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hritik.batteryruntimetracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:5:5-77
+11-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:5:22-74
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:6:5-77
+12-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+13-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:7:5-89
+13-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:7:22-86
+14    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+14-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:8:5-81
+14-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:8:22-78
+15
+16    <permission
+16-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.hritik.batteryruntimetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.hritik.batteryruntimetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:10:5-49:19
+23        android:name="com.hritik.batteryruntimetracker.App"
+23-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:11:9-28
+24        android:allowBackup="true"
+24-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:12:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.15.0] C:\Users\hrith\.gradle\caches\8.9\transforms\8e2321288572a3599ec437132184a10b\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:label="Battery Runtime Tracker"
+28-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:13:9-48
+29        android:testOnly="true"
+30        android:theme="@style/Theme.BatteryRuntimeTracker" >
+30-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:14:9-59
+31        <activity
+31-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:16:9-25:20
+32            android:name="com.hritik.batteryruntimetracker.MainActivity"
+32-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:17:13-41
+33            android:exported="true" >
+33-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:18:13-36
+34            <intent-filter>
+34-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:20:13-23:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:21:17-69
+35-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:21:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:22:17-77
+37-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:22:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <service
+41-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:27:9-36:19
+42            android:name="com.hritik.batteryruntimetracker.BatteryMonitorService"
+42-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:28:13-50
+43            android:exported="false"
+43-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:29:13-37
+44            android:foregroundServiceType="specialUse" >
+44-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:30:13-55
+45            <property
+45-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:32:13-34:62
+46                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+46-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:33:17-76
+47                android:value="battery runtime monitoring" />
+47-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:34:17-59
+48        </service>
+49
+50        <receiver
+50-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:38:9-47:20
+51            android:name="com.hritik.batteryruntimetracker.BootReceiver"
+51-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:39:13-41
+52            android:enabled="true"
+52-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:40:13-35
+53            android:exported="false" >
+53-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:41:13-37
+54            <intent-filter>
+54-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:43:13-45:29
+55                <action android:name="android.intent.action.BOOT_COMPLETED" />
+55-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:44:17-79
+55-->D:\Hritik Gupta\project\BatteryRuntimeTrackerFixed\app\src\main\AndroidManifest.xml:44:25-76
+56            </intent-filter>
+57        </receiver>
+58
+59        <activity
+59-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\hrith\.gradle\caches\8.9\transforms\c9dd8068a09a11253e12fa541aa38a70\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+60            android:name="androidx.compose.ui.tooling.PreviewActivity"
+60-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\hrith\.gradle\caches\8.9\transforms\c9dd8068a09a11253e12fa541aa38a70\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+61            android:exported="true" />
+61-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\hrith\.gradle\caches\8.9\transforms\c9dd8068a09a11253e12fa541aa38a70\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+62
+63        <provider
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+64            android:name="androidx.startup.InitializationProvider"
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+65            android:authorities="com.hritik.batteryruntimetracker.androidx-startup"
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+66            android:exported="false" >
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+67            <meta-data
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+69                android:value="androidx.startup" />
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hrith\.gradle\caches\8.9\transforms\be67dd832882137851d4bac6e98b61a5\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hrith\.gradle\caches\8.9\transforms\3cb277b44e02ffc06265797d094f7a8b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+71-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hrith\.gradle\caches\8.9\transforms\3cb277b44e02ffc06265797d094f7a8b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+72                android:value="androidx.startup" />
+72-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\hrith\.gradle\caches\8.9\transforms\3cb277b44e02ffc06265797d094f7a8b\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+75                android:value="androidx.startup" />
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+76        </provider>
+77
+78        <service
+78-->[androidx.room:room-runtime:2.6.1] C:\Users\hrith\.gradle\caches\8.9\transforms\6a8d99c9c4f1e9c3dea20ea6e378d2fd\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+79            android:name="androidx.room.MultiInstanceInvalidationService"
+79-->[androidx.room:room-runtime:2.6.1] C:\Users\hrith\.gradle\caches\8.9\transforms\6a8d99c9c4f1e9c3dea20ea6e378d2fd\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+80            android:directBootAware="true"
+80-->[androidx.room:room-runtime:2.6.1] C:\Users\hrith\.gradle\caches\8.9\transforms\6a8d99c9c4f1e9c3dea20ea6e378d2fd\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+81            android:exported="false" />
+81-->[androidx.room:room-runtime:2.6.1] C:\Users\hrith\.gradle\caches\8.9\transforms\6a8d99c9c4f1e9c3dea20ea6e378d2fd\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+82
+83        <receiver
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+84            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+85            android:directBootAware="false"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+86            android:enabled="true"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+87            android:exported="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+88            android:permission="android.permission.DUMP" >
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+90                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+91            </intent-filter>
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+93                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+96                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+99                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\hrith\.gradle\caches\8.9\transforms\fb3ec7fc0df624df7e892027aebda043\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+100            </intent-filter>
+101        </receiver>
+102    </application>
+103
+104</manifest>
